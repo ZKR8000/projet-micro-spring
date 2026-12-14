@@ -1,0 +1,10 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build
+target/
+dist/
+.angular/
+node_modules/
